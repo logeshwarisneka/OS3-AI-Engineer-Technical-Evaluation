@@ -1,0 +1,39 @@
+
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Environment variables and secrets
+.env
+**/.env
+*.env
+!.env.example
+**/.env.example
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+**/.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uploaded documents
+**/documents/*
+!**/documents/.gitkeep
+
+# Generated vector databases
+**/vector_db/*
+!**/vector_db/.gitkeep
